@@ -30,3 +30,8 @@ Installation & Setup
 4. Start the application:
    npm run dev
 5. Open the local URL in your browser to access the application.
+
+
+# Screenshot
+<img width="1383" height="1137" alt="ss" src="https://github.com/user-attachments/assets/c85065ac-c70f-4861-8a8b-647c92d2daa4" />
+
