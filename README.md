@@ -3,7 +3,7 @@ EyeValidator is a web-based application that validates eye prescription inputs f
 It checks SPH (Sphere), CYL (Cylinder), and Axis values and provides real-time feedback to help users identify invalid entries.
 
 
-Key Features:
+# Key Features:
 - Dual Eye Input: Separate input sections for left and right eye prescriptions.
 - SPH Validation: Checks the entered spherical power values.
 - CYL Validation: Validates cylindrical power values.
@@ -13,7 +13,7 @@ Key Features:
 
 
 
-Techstack:
+# Techstack:
 - React.js
 - JavaScript
 - HTML5
@@ -22,7 +22,7 @@ Techstack:
 
 
 
-Installation & Setup
+# Installation & Setup
 1. Clone this repository.
 2. Open the project folder in VS Code.
 3. Open the terminal and run:
