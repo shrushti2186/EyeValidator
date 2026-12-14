@@ -1,16 +1,26 @@
-# React + Vite
+EyeValidator is a web-based application that validates eye prescription inputs for both left and right eyes. 
+It checks SPH (Sphere), CYL (Cylinder), and Axis values and provides real-time feedback to help users identify invalid entries.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Key Features:
+-Dual Eye Input: Separate input sections for left and right eye prescriptions.
+-SPH Validation: Checks the entered spherical power values.
+-CYL Validation: Validates cylindrical power values.
+-Axis Validation: Checks the axis values against the accepted range.
+-Real-Time Feedback: Displays appropriate validation messages as users enter values.
+Input Error Handling: Helps identify incorrect or invalid entries.
 
-Currently, two official plugins are available:
+Techstack:
+React.js
+JavaScript
+HTML5
+CSS3
+Vite
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Installation & Setup
+1. Clone this repository.
+2. Open the project folder in VS Code.
+3. Open the terminal and run:
+   npm install
+4. Start the application:
+   npm run dev
+5. Open the local URL in your browser to access the application.
